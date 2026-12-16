@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online Orders | Artsy Bakehouse</title>
+  <meta name="description" content="Order celebration cakes, cookies, tea cakes, chocolate bonbons, desserts and savoury bakes from Artsy Bakehouse on WhatsApp.">
+  <meta name="theme-color" content="#fbf6ee">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Artsy Bakehouse">
+  <meta property="og:title" content="Online Orders | Artsy Bakehouse">
+  <meta property="og:description" content="Order celebration cakes, cookies, tea cakes, chocolate bonbons, desserts and savoury bakes from Artsy Bakehouse on WhatsApp.">
+  <meta property="og:url" content="https://www.artsybakehouse.in/shop.html">
+  <meta property="og:image" content="https://www.artsybakehouse.in/assets/images/bakes-and-cakes-banner.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="js/config.js" defer></script>
+  <script src="js/whatsapp.js" defer></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+  <noscript><p class="wrap"><a href="index.html">Home</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a> · To order, please turn on JavaScript or WhatsApp us on <a href="https://wa.me/919900833416">+91 9900833416</a>.</p></noscript>
+
+  <main id="main">
+    <div class="wrap shop-page">
+      <div class="page-head">
+        <h1 id="shop-title">Online Orders</h1>
+        <p class="lead" id="shop-text" data-default="Handcrafted cakes, cookies, breads and desserts, baked fresh. Add what you like to your cart, then send the order on WhatsApp.">Handcrafted cakes, cookies, breads and desserts, baked fresh. Add what you like to your cart, then send the order on WhatsApp.</p>
+      </div>
+      <div class="shop-tools">
+        <form class="shop-search" role="search"><span data-icon="search"></span><input type="search" id="shop-search" name="q" placeholder="Search the menu" aria-label="Search the menu" autocomplete="off"></form>
+        <label class="shop-sort"><span class="sr-only">Sort products</span>
+          <select id="shop-sort">
+            <option value="default">Default sorting</option>
+            <option value="popularity">Sort by popularity</option>
+            <option value="latest">Sort by latest</option>
+            <option value="price-asc">Sort by price: low to high</option>
+            <option value="price-desc">Sort by price: high to low</option>
+          </select></label>
+        <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+      </div>
+      <p class="shop-count" id="shop-count" role="status"></p>
+      <h2 class="sr-only">Products</h2>
+      <ul class="grid" id="shop-grid"></ul>
+      <button class="btn btn-line load-more" type="button" id="load-more" hidden>Load more</button>
+    </div>
+  </main>
+
+  <footer class="site-footer scallop" id="site-footer"></footer>
+</body>
+</html>
